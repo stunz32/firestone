@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: fireplace
+Version: 0.1.0
+Summary: Hearthstone engine reimplementation and simulator
+Home-page: https://hearthsim.info/fireplace/
+Download-URL: https://github.com/HearthSim/fireplace/tarball/master
+Author: Jerome Leclanche
+Author-email: jerome@leclan.ch
+Classifier: Development Status :: 2 - Pre-Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)
+Classifier: Programming Language :: Python
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Topic :: Games/Entertainment :: Simulation
+License-File: LICENSE
+Requires-Dist: hearthstone
+Requires-Dist: hearthstone_data
+Dynamic: download-url
+Dynamic: license-file

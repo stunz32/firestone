@@ -1,0 +1,6 @@
+b626ae680ca9f5676c27b26fc2dcfe66
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const tslib_1 = require("tslib");
+tslib_1.__exportStar(require("./lib/config/hero-power.config"), exports);
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJmaWxlIjoiRDpcXGN1cnNvciBib3RzXFxmaXJlc3RvbmUtMTYuMTIuOFxcbGlic1xcbWF0Y2gtY29hY2hcXGNvbW1vblxcc3JjXFxwdXJlLnRzIiwibWFwcGluZ3MiOiI7OztBQUFBLHlFQUErQyIsIm5hbWVzIjpbXSwic291cmNlcyI6WyJEOlxcY3Vyc29yIGJvdHNcXGZpcmVzdG9uZS0xNi4xMi44XFxsaWJzXFxtYXRjaC1jb2FjaFxcY29tbW9uXFxzcmNcXHB1cmUudHMiXSwic291cmNlc0NvbnRlbnQiOlsiZXhwb3J0ICogZnJvbSAnLi9saWIvY29uZmlnL2hlcm8tcG93ZXIuY29uZmlnJztcbiJdLCJ2ZXJzaW9uIjozfQ==

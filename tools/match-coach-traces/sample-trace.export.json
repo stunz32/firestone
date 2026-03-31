@@ -1,0 +1,49 @@
+{
+  "matchId": "sample-match",
+  "exportedAt": 0,
+  "traceCount": 3,
+  "traces": [
+    {
+      "id": "trace_sample-match_t1",
+      "matchId": "sample-match",
+      "turn": 1,
+      "hadLethal": true,
+      "inDanger": false,
+      "recommendation": {
+        "actions": [
+          {"description": "Attack face"}
+        ]
+      },
+      "alternatives": []
+    },
+    {
+      "id": "trace_sample-match_t2",
+      "matchId": "sample-match",
+      "turn": 2,
+      "hadLethal": false,
+      "inDanger": true,
+      "dangerAssessment": {"canDieNextTurn": true},
+      "recommendation": {
+        "actions": [
+          {"description": "Play a value minion"}
+        ]
+      },
+      "alternatives": []
+    },
+    {
+      "id": "trace_sample-match_t3",
+      "matchId": "sample-match",
+      "turn": 3,
+      "hadLethal": false,
+      "inDanger": false,
+      "recommendation": {
+        "actions": [
+          {"description": "Develop board"}
+        ]
+      },
+      "alternatives": [
+        {"scoreDifference": 40}
+      ]
+    }
+  ]
+}

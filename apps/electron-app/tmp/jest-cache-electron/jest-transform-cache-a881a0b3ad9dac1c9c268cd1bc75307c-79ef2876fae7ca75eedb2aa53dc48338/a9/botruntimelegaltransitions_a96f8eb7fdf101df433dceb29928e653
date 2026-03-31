@@ -1,0 +1,35 @@
+5a79c815f62ebe909e2cc123f6dfd86b
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.BOT_RUNTIME_LEGAL_TRANSITIONS = void 0;
+exports.BOT_RUNTIME_LEGAL_TRANSITIONS = {
+    acting: ['analyzing', 'break', 'completed', 'error', 'paused', 'recovering'],
+    analyzing: ['acting', 'completed', 'error', 'paused', 'recovering'],
+    break: ['disabled', 'idle', 'launching', 'paused', 'recovering'],
+    completed: ['disabled', 'idle'],
+    disabled: ['idle'],
+    error: ['disabled', 'paused', 'recovering'],
+    idle: ['analyzing', 'completed', 'disabled', 'launching', 'mulligan', 'paused', 'scheduled_wait'],
+    launching: ['analyzing', 'error', 'logging_in', 'mulligan', 'paused', 'recovering', 'selecting_mode'],
+    logging_in: ['analyzing', 'error', 'mulligan', 'paused', 'recovering', 'relogging', 'selecting_mode'],
+    mulligan: ['analyzing', 'error', 'paused', 'recovering'],
+    paused: ['disabled', 'idle', 'recovering'],
+    queueing: ['error', 'paused', 'recovering', 'waiting_for_match'],
+    recovering: [
+        'analyzing',
+        'disabled',
+        'error',
+        'logging_in',
+        'mulligan',
+        'paused',
+        'queueing',
+        'relogging',
+        'selecting_mode',
+    ],
+    relogging: ['analyzing', 'error', 'logging_in', 'mulligan', 'paused', 'recovering'],
+    scheduled_wait: ['disabled', 'idle', 'launching', 'paused'],
+    selecting_deck: ['analyzing', 'error', 'mulligan', 'paused', 'queueing', 'recovering'],
+    selecting_mode: ['analyzing', 'error', 'mulligan', 'paused', 'queueing', 'recovering', 'selecting_deck'],
+    waiting_for_match: ['analyzing', 'break', 'error', 'mulligan', 'paused', 'recovering'],
+};
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJmaWxlIjoiRDpcXGN1cnNvciBib3RzXFxmaXJlc3RvbmUtMTYuMTIuOFxcbGlic1xcYm90XFxjb21tb25cXHNyY1xcbGliXFxtb2RlbHNcXGJvdC1ydW50aW1lLWxlZ2FsLXRyYW5zaXRpb25zLnRzIiwibWFwcGluZ3MiOiI7OztBQUVhLFFBQUEsNkJBQTZCLEdBQWtFO0lBQzNHLE1BQU0sRUFBRSxDQUFDLFdBQVcsRUFBRSxPQUFPLEVBQUUsV0FBVyxFQUFFLE9BQU8sRUFBRSxRQUFRLEVBQUUsWUFBWSxDQUFDO0lBQzVFLFNBQVMsRUFBRSxDQUFDLFFBQVEsRUFBRSxXQUFXLEVBQUUsT0FBTyxFQUFFLFFBQVEsRUFBRSxZQUFZLENBQUM7SUFDbkUsS0FBSyxFQUFFLENBQUMsVUFBVSxFQUFFLE1BQU0sRUFBRSxXQUFXLEVBQUUsUUFBUSxFQUFFLFlBQVksQ0FBQztJQUNoRSxTQUFTLEVBQUUsQ0FBQyxVQUFVLEVBQUUsTUFBTSxDQUFDO0lBQy9CLFFBQVEsRUFBRSxDQUFDLE1BQU0sQ0FBQztJQUNsQixLQUFLLEVBQUUsQ0FBQyxVQUFVLEVBQUUsUUFBUSxFQUFFLFlBQVksQ0FBQztJQUMzQyxJQUFJLEVBQUUsQ0FBQyxXQUFXLEVBQUUsV0FBVyxFQUFFLFVBQVUsRUFBRSxXQUFXLEVBQUUsVUFBVSxFQUFFLFFBQVEsRUFBRSxnQkFBZ0IsQ0FBQztJQUNqRyxTQUFTLEVBQUUsQ0FBQyxXQUFXLEVBQUUsT0FBTyxFQUFFLFlBQVksRUFBRSxVQUFVLEVBQUUsUUFBUSxFQUFFLFlBQVksRUFBRSxnQkFBZ0IsQ0FBQztJQUNyRyxVQUFVLEVBQUUsQ0FBQyxXQUFXLEVBQUUsT0FBTyxFQUFFLFVBQVUsRUFBRSxRQUFRLEVBQUUsWUFBWSxFQUFFLFdBQVcsRUFBRSxnQkFBZ0IsQ0FBQztJQUNyRyxRQUFRLEVBQUUsQ0FBQyxXQUFXLEVBQUUsT0FBTyxFQUFFLFFBQVEsRUFBRSxZQUFZLENBQUM7SUFDeEQsTUFBTSxFQUFFLENBQUMsVUFBVSxFQUFFLE1BQU0sRUFBRSxZQUFZLENBQUM7SUFDMUMsUUFBUSxFQUFFLENBQUMsT0FBTyxFQUFFLFFBQVEsRUFBRSxZQUFZLEVBQUUsbUJBQW1CLENBQUM7SUFDaEUsVUFBVSxFQUFFO1FBQ1gsV0FBVztRQUNYLFVBQVU7UUFDVixPQUFPO1FBQ1AsWUFBWTtRQUNaLFVBQVU7UUFDVixRQUFRO1FBQ1IsVUFBVTtRQUNWLFdBQVc7UUFDWCxnQkFBZ0I7S0FDaEI7SUFDRCxTQUFTLEVBQUUsQ0FBQyxXQUFXLEVBQUUsT0FBTyxFQUFFLFlBQVksRUFBRSxVQUFVLEVBQUUsUUFBUSxFQUFFLFlBQVksQ0FBQztJQUNuRixjQUFjLEVBQUUsQ0FBQyxVQUFVLEVBQUUsTUFBTSxFQUFFLFdBQVcsRUFBRSxRQUFRLENBQUM7SUFDM0QsY0FBYyxFQUFFLENBQUMsV0FBVyxFQUFFLE9BQU8sRUFBRSxVQUFVLEVBQUUsUUFBUSxFQUFFLFVBQVUsRUFBRSxZQUFZLENBQUM7SUFDdEYsY0FBYyxFQUFFLENBQUMsV0FBVyxFQUFFLE9BQU8sRUFBRSxVQUFVLEVBQUUsUUFBUSxFQUFFLFVBQVUsRUFBRSxZQUFZLEVBQUUsZ0JBQWdCLENBQUM7SUFDeEcsaUJBQWlCLEVBQUUsQ0FBQyxXQUFXLEVBQUUsT0FBTyxFQUFFLE9BQU8sRUFBRSxVQUFVLEVBQUUsUUFBUSxFQUFFLFlBQVksQ0FBQztDQUN0RixDQUFDIiwibmFtZXMiOltdLCJzb3VyY2VzIjpbIkQ6XFxjdXJzb3IgYm90c1xcZmlyZXN0b25lLTE2LjEyLjhcXGxpYnNcXGJvdFxcY29tbW9uXFxzcmNcXGxpYlxcbW9kZWxzXFxib3QtcnVudGltZS1sZWdhbC10cmFuc2l0aW9ucy50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgdHlwZSB7IEJvdFJ1bnRpbWVTdGF0ZSB9IGZyb20gJy4vYm90LXJ1bnRpbWUtc3RhdGUnO1xuXG5leHBvcnQgY29uc3QgQk9UX1JVTlRJTUVfTEVHQUxfVFJBTlNJVElPTlM6IFJlYWRvbmx5PFJlY29yZDxCb3RSdW50aW1lU3RhdGUsIHJlYWRvbmx5IEJvdFJ1bnRpbWVTdGF0ZVtdPj4gPSB7XG5cdGFjdGluZzogWydhbmFseXppbmcnLCAnYnJlYWsnLCAnY29tcGxldGVkJywgJ2Vycm9yJywgJ3BhdXNlZCcsICdyZWNvdmVyaW5nJ10sXG5cdGFuYWx5emluZzogWydhY3RpbmcnLCAnY29tcGxldGVkJywgJ2Vycm9yJywgJ3BhdXNlZCcsICdyZWNvdmVyaW5nJ10sXG5cdGJyZWFrOiBbJ2Rpc2FibGVkJywgJ2lkbGUnLCAnbGF1bmNoaW5nJywgJ3BhdXNlZCcsICdyZWNvdmVyaW5nJ10sXG5cdGNvbXBsZXRlZDogWydkaXNhYmxlZCcsICdpZGxlJ10sXG5cdGRpc2FibGVkOiBbJ2lkbGUnXSxcblx0ZXJyb3I6IFsnZGlzYWJsZWQnLCAncGF1c2VkJywgJ3JlY292ZXJpbmcnXSxcblx0aWRsZTogWydhbmFseXppbmcnLCAnY29tcGxldGVkJywgJ2Rpc2FibGVkJywgJ2xhdW5jaGluZycsICdtdWxsaWdhbicsICdwYXVzZWQnLCAnc2NoZWR1bGVkX3dhaXQnXSxcblx0bGF1bmNoaW5nOiBbJ2FuYWx5emluZycsICdlcnJvcicsICdsb2dnaW5nX2luJywgJ211bGxpZ2FuJywgJ3BhdXNlZCcsICdyZWNvdmVyaW5nJywgJ3NlbGVjdGluZ19tb2RlJ10sXG5cdGxvZ2dpbmdfaW46IFsnYW5hbHl6aW5nJywgJ2Vycm9yJywgJ211bGxpZ2FuJywgJ3BhdXNlZCcsICdyZWNvdmVyaW5nJywgJ3JlbG9nZ2luZycsICdzZWxlY3RpbmdfbW9kZSddLFxuXHRtdWxsaWdhbjogWydhbmFseXppbmcnLCAnZXJyb3InLCAncGF1c2VkJywgJ3JlY292ZXJpbmcnXSxcblx0cGF1c2VkOiBbJ2Rpc2FibGVkJywgJ2lkbGUnLCAncmVjb3ZlcmluZyddLFxuXHRxdWV1ZWluZzogWydlcnJvcicsICdwYXVzZWQnLCAncmVjb3ZlcmluZycsICd3YWl0aW5nX2Zvcl9tYXRjaCddLFxuXHRyZWNvdmVyaW5nOiBbXG5cdFx0J2FuYWx5emluZycsXG5cdFx0J2Rpc2FibGVkJyxcblx0XHQnZXJyb3InLFxuXHRcdCdsb2dnaW5nX2luJyxcblx0XHQnbXVsbGlnYW4nLFxuXHRcdCdwYXVzZWQnLFxuXHRcdCdxdWV1ZWluZycsXG5cdFx0J3JlbG9nZ2luZycsXG5cdFx0J3NlbGVjdGluZ19tb2RlJyxcblx0XSxcblx0cmVsb2dnaW5nOiBbJ2FuYWx5emluZycsICdlcnJvcicsICdsb2dnaW5nX2luJywgJ211bGxpZ2FuJywgJ3BhdXNlZCcsICdyZWNvdmVyaW5nJ10sXG5cdHNjaGVkdWxlZF93YWl0OiBbJ2Rpc2FibGVkJywgJ2lkbGUnLCAnbGF1bmNoaW5nJywgJ3BhdXNlZCddLFxuXHRzZWxlY3RpbmdfZGVjazogWydhbmFseXppbmcnLCAnZXJyb3InLCAnbXVsbGlnYW4nLCAncGF1c2VkJywgJ3F1ZXVlaW5nJywgJ3JlY292ZXJpbmcnXSxcblx0c2VsZWN0aW5nX21vZGU6IFsnYW5hbHl6aW5nJywgJ2Vycm9yJywgJ211bGxpZ2FuJywgJ3BhdXNlZCcsICdxdWV1ZWluZycsICdyZWNvdmVyaW5nJywgJ3NlbGVjdGluZ19kZWNrJ10sXG5cdHdhaXRpbmdfZm9yX21hdGNoOiBbJ2FuYWx5emluZycsICdicmVhaycsICdlcnJvcicsICdtdWxsaWdhbicsICdwYXVzZWQnLCAncmVjb3ZlcmluZyddLFxufTtcbiJdLCJ2ZXJzaW9uIjozfQ==

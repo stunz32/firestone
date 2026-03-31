@@ -1,0 +1,2 @@
+hearthstone
+hearthstone_data

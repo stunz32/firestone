@@ -1,0 +1,128 @@
+{
+  "generatedAt": "2026-02-27T04:19:43.889Z",
+  "inputFiles": [
+    "sample-trace.json"
+  ],
+  "totalMatches": 1,
+  "totalTurns": 3,
+  "aggregateGrade": "F",
+  "results": [
+    {
+      "matchId": "sample-match",
+      "turnsAnalyzed": 3,
+      "traces": [
+        {
+          "id": "trace_sample-match_t1",
+          "matchId": "sample-match",
+          "turn": 1,
+          "hadLethal": true,
+          "inDanger": false,
+          "recommendation": {
+            "actions": [
+              {
+                "description": "Attack face"
+              }
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "id": "trace_sample-match_t2",
+          "matchId": "sample-match",
+          "turn": 2,
+          "hadLethal": false,
+          "inDanger": true,
+          "dangerAssessment": {
+            "canDieNextTurn": true
+          },
+          "recommendation": {
+            "actions": [
+              {
+                "description": "Play a value minion"
+              }
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "id": "trace_sample-match_t3",
+          "matchId": "sample-match",
+          "turn": 3,
+          "hadLethal": false,
+          "inDanger": false,
+          "recommendation": {
+            "actions": [
+              {
+                "description": "Develop board"
+              }
+            ]
+          },
+          "alternatives": [
+            {
+              "scoreDifference": 40
+            }
+          ]
+        }
+      ],
+      "blunderSummary": {
+        "matchId": "sample-match",
+        "totalTurns": 3,
+        "blunderCount": 3,
+        "blundersByType": {
+          "LETHAL_MISSED": 1,
+          "DANGER_IGNORED": 1,
+          "RESOURCE_WASTE": 0,
+          "SEQUENCE_ERROR": 0,
+          "TARGET_ERROR": 0,
+          "DOMINATED_PLAY": 1,
+          "OTHER": 0
+        },
+        "totalPointsLost": 190,
+        "lethalMissed": 1,
+        "dangerIgnored": 1,
+        "sequenceErrors": 0,
+        "blunders": [
+          {
+            "traceId": "trace_sample-match_t1",
+            "turn": 1,
+            "isBlunder": true,
+            "blunderType": "LETHAL_MISSED",
+            "severity": "game-losing",
+            "pointsLost": 100,
+            "description": "Missed lethal on turn 1",
+            "suggestion": "Always check for lethal before making other plays"
+          },
+          {
+            "traceId": "trace_sample-match_t2",
+            "turn": 2,
+            "isBlunder": true,
+            "blunderType": "DANGER_IGNORED",
+            "severity": "severe",
+            "pointsLost": 50,
+            "description": "Ignored lethal threat on turn 2",
+            "suggestion": "Prioritize survival when opponent has lethal"
+          },
+          {
+            "traceId": "trace_sample-match_t3",
+            "turn": 3,
+            "isBlunder": true,
+            "blunderType": "DOMINATED_PLAY",
+            "severity": "moderate",
+            "pointsLost": 40,
+            "description": "Suboptimal play on turn 3: Better line available (+40 points)",
+            "suggestion": "Consider alternative plays that maximize value"
+          }
+        ],
+        "grade": "F",
+        "gradeDescription": "Needs work - many critical errors"
+      },
+      "errors": []
+    }
+  ],
+  "summary": {
+    "totalBlunders": 3,
+    "lethalMissed": 1,
+    "dangerIgnored": 1,
+    "averageBlunderRate": 1
+  }
+}

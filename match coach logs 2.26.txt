@@ -1,0 +1,398 @@
+match coach logs 2.26
+
+environment is production
+main.cc72a98cbf09d53f.js:404202 Angular is running in development mode.
+main.cc72a98cbf09d53f.js:381454 version is 16.12.8
+main.cc72a98cbf09d53f.js:187628 NODE_ENV production
+main.cc72a98cbf09d53f.js:187667 "APP_CHANNEL" | "" | 
+main.cc72a98cbf09d53f.js:187667 "full screen change window size" | 2752 | 1073 | 2752 | 1073 | 
+main.cc72a98cbf09d53f.js:187667 "no-format" | "full screen current window" | {"id":"Window_Extension_lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob_FullScreenOverlaysWindow","name":"FullScreenOverlaysWindow","width":375,"height":900,"top":0,"left":0,"isVisible":true,"logicalBounds":{"top":0,"left":0,"width":300,"height":720},"state":"Normal","dpiScale":1.25,"stateEx":"normal","monitorId":"\\\\.\\DISPLAY1","type":"OffScreen","isDpiUnAware":false} | 
+main.cc72a98cbf09d53f.js:187667 "overwolf.windows.changeSize is deprecated. " | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "full screen change window position" | 
+main.cc72a98cbf09d53f.js:187667 "handling new notification" |  | 
+main.cc72a98cbf09d53f.js:187667 "[notifications] notif created" | "uv2aeioe8" | 
+2main.cc72a98cbf09d53f.js:187667 "[arena-ai-panel-wrapper] visibility check" | {"scene":null,"isDraftScene":false,"aiEnabled":true,"shouldShow":false} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] widget visibility" | {"currentScene":null,"enabledFromPrefs":true,"inGame":false,"gameEnded":false,"isSupported":false,"mulliganOver":false,"turn":0,"isPastMulligan":false,"hasShownBefore":false} | 
+main.cc72a98cbf09d53f.js:187667 "[arena-ai-panel-wrapper] Auto-closed panel (left draft scene)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach-badge] visibility" | {"currentScene":null,"enabledFromPrefs":true,"inSupportedGame":false,"shouldShowBadge":true,"result":false} | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] should show widget?" | null | true |  | "=> FINAL:" |  | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] should show widget?" | 3 | true |  | "=> FINAL:" |  | 
+2main.cc72a98cbf09d53f.js:187667 "[arena-ai-panel-wrapper] visibility check" | {"scene":3,"isDraftScene":false,"aiEnabled":true,"shouldShow":false} | 
+main.cc72a98cbf09d53f.js:187667 "[notifications] notif destroyed" | "ojgeaeluka" | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] should show widget?" | 16 | true |  | "=> FINAL:" |  | 
+2main.cc72a98cbf09d53f.js:187667 "[arena-ai-panel-wrapper] visibility check" | {"scene":16,"isDraftScene":false,"aiEnabled":true,"shouldShow":false} | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] should show widget?" | 13 | true |  | "=> FINAL:" |  | 
+2main.cc72a98cbf09d53f.js:187667 "[arena-ai-panel-wrapper] visibility check" | {"scene":13,"isDraftScene":false,"aiEnabled":true,"shouldShow":false} | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] should show widget?" | 4 | true |  | "=> FINAL:" |  | 
+2main.cc72a98cbf09d53f.js:187667 "[arena-ai-panel-wrapper] visibility check" | {"scene":4,"isDraftScene":false,"aiEnabled":true,"shouldShow":false} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] widget visibility" | {"currentScene":4,"enabledFromPrefs":true,"inGame":true,"gameEnded":false,"isSupported":true,"gameType":1,"mulliganOver":false,"turn":0,"isPastMulligan":false,"hasShownBefore":false,"shouldShow":false} | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] should show widget?" | 4 | true | true | "=> FINAL:" | true | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] Analyzing mulligan" | 
+main.cc72a98cbf09d53f.js:187667 "[deck-tracker] using deck" | "AAEBAR8E458E5J8EzsAGguYGDdEUmrwCh/sCnssD8uEDqZ8Eqp8EpKAEu6AE4PgF7ZsG6KkGr5IHAAA=" | "for player" | "player" | 
+main.cc72a98cbf09d53f.js:187667 "[analytics] reusing Plausible instance" | 
+main.cc72a98cbf09d53f.js:187667 "[deck-tracker] using deck" | "AAEBAaIHAA+0AdgBnAK0AtMC2QKFA50DywPNA4sE7gSeBcYFmgcA" | "for player" | "opponent" | 
+main.cc72a98cbf09d53f.js:187667 "building archetype options" | "AAEBAR8E458E5J8EzsAGguYGDdEUmrwCh/sCnssD8uEDqZ8Eqp8EpKAEu6AE4PgF7ZsG6KkGr5IHAAA=" | "wild" | "legend-diamond" | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] Analyzing mulligan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] widget visibility" | {"currentScene":4,"enabledFromPrefs":true,"inGame":true,"gameEnded":false,"isSupported":true,"gameType":1,"mulliganOver":true,"turn":0,"isPastMulligan":true,"hasShownBefore":true,"shouldShow":true} | 
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+main.cc72a98cbf09d53f.js:187667 "[match-coach-badge] visibility" | {"currentScene":4,"enabledFromPrefs":true,"inSupportedGame":true,"shouldShowBadge":true,"result":true} | 
+main.cc72a98cbf09d53f.js:187667 "[mulligan-coach] should show widget?" | 4 | true | false | "=> FINAL:" | false | 
+match-coach.worker:1 Failed to load module script: The server responded with a non-JavaScript MIME type of "". Strict MIME type checking is enforced for module scripts per HTML spec.
+main.cc72a98cbf09d53f.js:187667 "(ERROR)" | "Error\n    at console.error (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/main.cc72a98cbf09d53f.js:187675:25)\n    at state.worker.onerror [as __zone_symbol__ON_PROPERTYerror] (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/main.cc72a98cbf09d53f.js:328502:19)\n    at Worker.wrapFn (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:2722:35)\n    at _ZoneDelegate.invokeTask (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:2349:171)\n    at overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/main.cc72a98cbf09d53f.js:389397:49\n    at AsyncStackTaggingZoneSpec.onInvokeTask (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/main.cc72a98cbf09d53f.js:389397:30)\n    at _ZoneDelegate.invokeTask (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:2349:54)\n    at Object.onInvokeTask (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/main.cc72a98cbf09d53f.js:389717:25)\n    at _ZoneDelegate.invokeTask (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:2349:54)\n    at ZoneImpl.runTask (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:2119:39)\n    at ZoneTask.invokeTask [as invoke] (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:2429:26)\n    at invokeTask (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:3047:12)\n    at globalCallback (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:3077:21)\n    at Worker.globalZoneAwareCallback (overwolf-extension://lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob/Files/polyfills.725d1903bbd44af2.js:3108:12)\n|\"[MatchCoachWorker] Worker error:\" | {\"isTrusted\":true} | " | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187713 [MatchCoachWorker] Worker error: Event
+(anonymous) @ main.cc72a98cbf09d53f.js:187713
+127.0.0.1:11434/api/tags:1  Failed to load resource: net::ERR_CONNECTION_REFUSED
+main.cc72a98cbf09d53f.js:187667 "[ollama] Cannot connect to Ollama - likely CORS issue.\nTo fix: Set OLLAMA_ORIGINS environment variable before starting Ollama:\n  Windows: set OLLAMA_ORIGINS=* && ollama serve\n  Or add to system environment variables and restart Ollama.\nSee: https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server" | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] AI connected:" | false | 
+127.0.0.1:7242/ingest/5d61a633-ead0-4eaf-bd75-0638fb3e977a:1  Failed to load resource: net::ERR_CONNECTION_REFUSED
+127.0.0.1:7242/ingest/5d61a633-ead0-4eaf-bd75-0638fb3e977a:1  Failed to load resource: net::ERR_CONNECTION_REFUSED
+127.0.0.1:7242/ingest/5d61a633-ead0-4eaf-bd75-0638fb3e977a:1  Failed to load resource: net::ERR_CONNECTION_REFUSED
+127.0.0.1:7242/ingest/5d61a633-ead0-4eaf-bd75-0638fb3e977a:1  Failed to load resource: net::ERR_CONNECTION_REFUSED
+127.0.0.1:7242/ingest/5d61a633-ead0-4eaf-bd75-0638fb3e977a:1  Failed to load resource: net::ERR_CONNECTION_REFUSED
+127.0.0.1:7242/ingest/5d61a633-ead0-4eaf-bd75-0638fb3e977a:1  Failed to load resource: net::ERR_CONNECTION_REFUSED
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "no_plan" | 
+4main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 2 mana spent but only 1 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (no_plan):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 1, need 2" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+4main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 2 mana spent but only 1 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach-badge] visibility" | {"currentScene":4,"enabledFromPrefs":true,"inSupportedGame":true,"shouldShowBadge":false,"result":false} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 1, need 2" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+4main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 2 mana spent but only 1 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"SCH_300","entityId":31,"cost":1,"cardType":"SPELL","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":1,"currentMana":0,"manaSpent":1} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 2" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 1 mana spent but only 0 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 1 mana spent but only 0 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 1 mana spent but only 0 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Discovered cards detected:" | [{"entityId":78,"cardId":"END_015","cardName":"Triennium Rex","manaCost":5,"actualManaCost":5,"cardType":"MINION","isPlayable":true,"hasTargets":false,"attack":5,"health":5,"mechanics":["DEATHRATTLE","KINDRED"],"creatorCardId":"SCH_300","roles":["THREAT"],"qualityTier":"standard"}] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_discovered" | 
+main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 1 mana spent but only 0 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (card_discovered):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 1 mana spent but only 0 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[DynamicSequencer] Invalid checkpoint branch detected: 1 mana spent but only 0 available. Checkpoint action: Wound Prey. Rejecting branch." | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"AV_COIN2","entityId":68,"cost":0,"cardType":"SPELL","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":0,"currentMana":1,"manaSpent":0} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Advanced plan to step 1/2" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"CORE_UNG_912","entityId":24,"cost":1,"cardType":"MINION","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":1,"currentMana":0,"manaSpent":1} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Discovered cards detected:" | [{"entityId":85,"cardId":"OG_326","cardName":"Duskboar","manaCost":2,"actualManaCost":2,"cardType":"MINION","isPlayable":true,"hasTargets":false,"attack":4,"health":1,"creatorCardId":"CORE_UNG_912","roles":["EARLY_TEMPO"],"qualityTier":"standard"}] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_discovered" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (card_discovered):" | "Setup" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Opponent's turn - applying badge priority" | 
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting TURN_START:" | {"turn":2} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: TURN_START" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "new_turn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (new_turn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach-badge] visibility" | {"currentScene":4,"enabledFromPrefs":true,"inSupportedGame":true,"shouldShowBadge":true,"result":true} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach-badge] visibility" | {"currentScene":4,"enabledFromPrefs":true,"inSupportedGame":true,"shouldShowBadge":false,"result":false} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"OG_326","entityId":85,"cost":2,"cardType":"MINION","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":2,"currentMana":0,"manaSpent":2} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 2" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Setup" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Opponent's turn - applying badge priority" | 
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+main.cc72a98cbf09d53f.js:187667 "full screen change window size" | 2752 | 1073 | 2752 | 1073 | 
+main.cc72a98cbf09d53f.js:187667 "no-format" | "full screen current window" | {"id":"Window_Extension_lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob_FullScreenOverlaysWindow","name":"FullScreenOverlaysWindow","width":3440,"height":1341,"top":0,"left":0,"isVisible":true,"logicalBounds":{"top":0,"left":0,"width":2752,"height":1072},"state":"Normal","dpiScale":1.25,"stateEx":"normal","monitorId":"\\\\.\\DISPLAY1","type":"OffScreen","isDpiUnAware":false} | 
+main.cc72a98cbf09d53f.js:187667 "overwolf.windows.changeSize is deprecated. " | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "full screen change window position" | 
+main.cc72a98cbf09d53f.js:187667 "full screen change window size" | 2752 | 1073 | 2752 | 1073 | 
+main.cc72a98cbf09d53f.js:187667 "no-format" | "full screen current window" | {"id":"Window_Extension_lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob_FullScreenOverlaysWindow","name":"FullScreenOverlaysWindow","width":3440,"height":1341,"top":0,"left":0,"isVisible":true,"logicalBounds":{"top":0,"left":0,"width":2752,"height":1073},"state":"Normal","dpiScale":1.25,"stateEx":"normal","monitorId":"\\\\.\\DISPLAY1","type":"OffScreen","isDpiUnAware":false} | 
+main.cc72a98cbf09d53f.js:187667 "overwolf.windows.changeSize is deprecated. " | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "full screen change window position" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting TURN_START:" | {"turn":3} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: TURN_START" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "new_turn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (new_turn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"CORE_BAR_801","entityId":26,"cost":1,"cardType":"SPELL","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":3,"currentMana":2,"manaSpent":1} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 2, need 3" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"CFM_321","entityId":25,"cost":2,"cardType":"MINION","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":2,"currentMana":0,"manaSpent":2} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 2" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Setup" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Discovered cards detected:" | [{"entityId":96,"cardId":"ETC_035","cardName":"Drum Soloist","manaCost":5,"actualManaCost":5,"cardType":"MINION","isPlayable":true,"hasTargets":false,"attack":5,"health":5,"mechanics":["BATTLECRY","TAUNT"],"creatorCardId":"CFM_321","roles":["THREAT","TAUNT"],"qualityTier":"standard"}] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_discovered" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "full screen change window size" | 2752 | 1073 | 2752 | 1073 | 
+main.cc72a98cbf09d53f.js:187667 "no-format" | "full screen current window" | {"id":"Window_Extension_lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob_FullScreenOverlaysWindow","name":"FullScreenOverlaysWindow","width":3440,"height":1341,"top":0,"left":0,"isVisible":true,"logicalBounds":{"top":0,"left":0,"width":2752,"height":1073},"state":"Normal","dpiScale":1.25,"stateEx":"normal","monitorId":"\\\\.\\DISPLAY1","type":"OffScreen","isDpiUnAware":false} | 
+main.cc72a98cbf09d53f.js:187667 "overwolf.windows.changeSize is deprecated. " | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "full screen change window position" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Opponent's turn - applying badge priority" | 
+main.cc72a98cbf09d53f.js:187667 "full screen change window size" | 2752 | 1073 | 2752 | 1073 | 
+main.cc72a98cbf09d53f.js:187667 "no-format" | "full screen current window" | {"id":"Window_Extension_lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob_FullScreenOverlaysWindow","name":"FullScreenOverlaysWindow","width":3440,"height":1341,"top":0,"left":0,"isVisible":true,"logicalBounds":{"top":0,"left":0,"width":2752,"height":1073},"state":"Normal","dpiScale":1.25,"stateEx":"normal","monitorId":"\\\\.\\DISPLAY1","type":"OffScreen","isDpiUnAware":false} | 
+main.cc72a98cbf09d53f.js:187667 "overwolf.windows.changeSize is deprecated. " | 
+(anonymous) @ main.cc72a98cbf09d53f.js:187667
+main.cc72a98cbf09d53f.js:187667 "full screen change window position" | 
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting TURN_START:" | {"turn":4} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: TURN_START" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "new_turn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (new_turn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"END_015","entityId":78,"cost":5,"cardType":"MINION","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":4,"currentMana":0,"manaSpent":4} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 4" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Setup" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Opponent's turn - applying badge priority" | 
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+undefined:1  Failed to load resource: the server responded with a status of 404 (Local file not found)
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting TURN_START:" | {"turn":5} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: TURN_START" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "new_turn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (new_turn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"ETC_035","entityId":96,"cost":5,"cardType":"MINION","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":5,"currentMana":0,"manaSpent":5} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 5" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Setup" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Opponent's turn - applying badge priority" | 
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting TURN_START:" | {"turn":6} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: TURN_START" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "new_turn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (new_turn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"CORE_DS1_184","entityId":6,"cost":1,"cardType":"SPELL","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":6,"currentMana":5,"manaSpent":1} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 5, need 6" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["CORE_BRM_013"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["CORE_BRM_013"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["CORE_BRM_013"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"BOT_402","entityId":17,"cost":1,"cardType":"SPELL","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":5,"currentMana":4,"manaSpent":1} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["CORE_BRM_013"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (card_drawn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Discovered cards detected:" | [{"entityId":110,"cardId":"LOE_021","cardName":"Dart Trap","manaCost":2,"actualManaCost":2,"cardType":"SPELL","isPlayable":true,"hasTargets":false,"mechanics":["SECRET","DEAL_DAMAGE"],"creatorCardId":"BOT_402","roles":["TECH_CARD"],"qualityTier":"situational"}] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_discovered" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["LOE_021"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["LOE_021"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["LOE_021"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["LOE_021"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["LOE_021"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New plan not significantly better (0.0 points). Keeping committed plan." | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting CARD_PLAYED:" | {"cardId":"CORE_BRM_013","entityId":13,"cost":2,"cardType":"SPELL","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: CARD_PLAYED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":4,"currentMana":2,"manaSpent":2} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] New cards detected:" | ["LOE_021"] | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "card_drawn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (card_drawn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting HERO_POWER_USED:" | {"heroPowerCardId":"HERO_05dbp","secretTriggered":false,"triggeredSecretEntityIds":[]} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: HERO_POWER_USED" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting MANA_CHANGED:" | {"previousMana":2,"currentMana":0,"manaSpent":2} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: MANA_CHANGED" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Divergence: Insufficient mana for remaining plan. Have 0, need 2" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "plan_step_diverged" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Cannot continue with plan, committing to new plan" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (plan_step_diverged):" | "Setup" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Opponent's turn - applying badge priority" | 
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+static.zerotoheroes.com/hearthstone/cardart/tiles/undefined.png:1  Failed to load resource: the server responded with a status of 404 ()
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[GameEventsEmitter] Emitting TURN_START:" | {"turn":7} | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Received event: TURN_START" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Re-analyzing:" | "new_turn" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Committed new plan (new_turn):" | "Develop 1" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Processing game state update" | 
+main.cc72a98cbf09d53f.js:187667 "[match-coach] Keeping committed plan (no significant change)" | 
+
+
